@@ -1,0 +1,795 @@
+[
+  {
+    "scene": 1,
+    "beat": 1,
+    "start": 0.4,
+    "end": 3.47374,
+    "text": "How can we rank news when recommendation logs are incomplete?",
+    "lines": [
+      "How can we rank news when recommendation logs are incomplete?"
+    ]
+  },
+  {
+    "scene": 1,
+    "beat": 1,
+    "start": 3.53374,
+    "end": 6.64,
+    "text": "PEC-Fuse keeps each source of evidence distinct until scoring.",
+    "lines": [
+      "PEC-Fuse keeps each source of evidence distinct until scoring."
+    ]
+  },
+  {
+    "scene": 1,
+    "beat": 2,
+    "start": 6.9,
+    "end": 9.875714,
+    "text": "Developed with Taesu Cheong at Korea University,",
+    "lines": [
+      "Developed with Taesu Cheong at Korea University,"
+    ]
+  },
+  {
+    "scene": 1,
+    "beat": 2,
+    "start": 9.935714,
+    "end": 14.09,
+    "text": "our approach combines preference, recommendation traces, and prior consumption",
+    "lines": [
+      "our approach combines preference,",
+      "recommendation traces, and prior consumption"
+    ]
+  },
+  {
+    "scene": 1,
+    "beat": 2,
+    "start": 14.15,
+    "end": 17.44,
+    "text": "with user and item context in a single candidate record.",
+    "lines": [
+      "with user and item context in a single candidate record."
+    ]
+  },
+  {
+    "scene": 2,
+    "beat": 1,
+    "start": 18.4,
+    "end": 21.3025,
+    "text": "Consider a policy article for an energy-focused reader.",
+    "lines": [
+      "Consider a policy article for an energy-focused reader."
+    ]
+  },
+  {
+    "scene": 2,
+    "beat": 1,
+    "start": 21.3625,
+    "end": 23.54,
+    "text": "Their stated profile supports it.",
+    "lines": [
+      "Their stated profile supports it."
+    ]
+  },
+  {
+    "scene": 2,
+    "beat": 2,
+    "start": 23.8,
+    "end": 26.061951,
+    "text": "Earlier clicks also support it,",
+    "lines": [
+      "Earlier clicks also support it,"
+    ]
+  },
+  {
+    "scene": 2,
+    "beat": 2,
+    "start": 26.121951,
+    "end": 29.14,
+    "text": "but the retained recommendation trace has no entry.",
+    "lines": [
+      "but the retained recommendation trace has no entry."
+    ]
+  },
+  {
+    "scene": 2,
+    "beat": 3,
+    "start": 29.4,
+    "end": 31.805663,
+    "text": "That absence is not dislike.",
+    "lines": [
+      "That absence is not dislike."
+    ]
+  },
+  {
+    "scene": 2,
+    "beat": 3,
+    "start": 31.865663,
+    "end": 35.54,
+    "text": "Semantic evidence should remain available to the model.",
+    "lines": [
+      "Semantic evidence should remain available to the model."
+    ]
+  },
+  {
+    "scene": 3,
+    "beat": 1,
+    "start": 36.4,
+    "end": 39.642336,
+    "text": "Averaging sources too early hides distinctions.",
+    "lines": [
+      "Averaging sources too early hides distinctions."
+    ]
+  },
+  {
+    "scene": 3,
+    "beat": 1,
+    "start": 39.702336,
+    "end": 43.54,
+    "text": "These candidates both receive 0.5, but for opposite reasons.",
+    "lines": [
+      "These candidates both receive 0.5, but for opposite reasons."
+    ]
+  },
+  {
+    "scene": 3,
+    "beat": 2,
+    "start": 43.8,
+    "end": 46.664118,
+    "text": "One has profile support; the other, history support.",
+    "lines": [
+      "One has profile support; the other, history support."
+    ]
+  },
+  {
+    "scene": 3,
+    "beat": 2,
+    "start": 46.724118,
+    "end": 48.94,
+    "text": "The scalar hides that difference.",
+    "lines": [
+      "The scalar hides that difference."
+    ]
+  },
+  {
+    "scene": 3,
+    "beat": 3,
+    "start": 49.2,
+    "end": 52.033678,
+    "text": "PEC-Fuse retains separate coordinates",
+    "lines": [
+      "PEC-Fuse retains separate coordinates"
+    ]
+  },
+  {
+    "scene": 3,
+    "beat": 3,
+    "start": 52.093678,
+    "end": 55.54,
+    "text": "so those reasons remain accessible to the learner.",
+    "lines": [
+      "so those reasons remain accessible to the learner."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 1,
+    "start": 56.4,
+    "end": 59.519478,
+    "text": "For each candidate, P measures profile alignment.",
+    "lines": [
+      "For each candidate, P measures profile alignment."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 1,
+    "start": 59.579478,
+    "end": 62.906045,
+    "text": "E records retained recommendation membership and rank.",
+    "lines": [
+      "E records retained recommendation membership and rank."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 1,
+    "start": 62.966045,
+    "end": 65.34,
+    "text": "C summarizes prior consumption.",
+    "lines": [
+      "C summarizes prior consumption."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 2,
+    "start": 65.6,
+    "end": 70.85129,
+    "text": "Z adds the context: preference weights, history statistics, freshness, and popularity.",
+    "lines": [
+      "Z adds the context: preference weights,",
+      "history statistics, freshness, and popularity."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 2,
+    "start": 70.91129,
+    "end": 75.34,
+    "text": "Similarity is now accompanied by information about the user and item.",
+    "lines": [
+      "Similarity is now accompanied by information about the user and item."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 3,
+    "start": 75.6,
+    "end": 80.570851,
+    "text": "The complete record contains 25 fields, including six explicit products.",
+    "lines": [
+      "The complete record contains 25 fields,",
+      "including six explicit products."
+    ]
+  },
+  {
+    "scene": 4,
+    "beat": 3,
+    "start": 80.630851,
+    "end": 85.44,
+    "text": "Each source remains identifiable inside one learned scoring function.",
+    "lines": [
+      "Each source remains identifiable inside one learned scoring function."
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 1,
+    "start": 86.45,
+    "end": 89.605875,
+    "text": "Here is how consumption becomes candidate-aware.",
+    "lines": [
+      "Here is how consumption becomes candidate-aware."
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 1,
+    "start": 89.665875,
+    "end": 93.510375,
+    "text": "Keep the click history fixed, and start with our policy article.",
+    "lines": [
+      "Keep the click history fixed, and start with our policy article."
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 2,
+    "start": 93.790375,
+    "end": 96.630424,
+    "text": "Policy-related clicks receive most of the weight.",
+    "lines": [
+      "Policy-related clicks receive most of the weight."
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 2,
+    "start": 96.690424,
+    "end": 98.887597,
+    "text": "Now switch to a sports article:",
+    "lines": [
+      "Now switch to a sports article:"
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 2,
+    "start": 98.947597,
+    "end": 101.466208,
+    "text": "the attention shifts with the candidate.",
+    "lines": [
+      "the attention shifts with the candidate."
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 3,
+    "start": 101.746208,
+    "end": 105.490344,
+    "text": "The equation combines semantic similarity with time decay,",
+    "lines": [
+      "The equation combines semantic similarity with time decay,"
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 3,
+    "start": 105.550344,
+    "end": 108.104694,
+    "text": "then sums weighted similarities.",
+    "lines": [
+      "then sums weighted similarities."
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 3,
+    "start": 108.164694,
+    "end": 111.680025,
+    "text": "Together with mean, maximum, and top-three summaries,",
+    "lines": [
+      "Together with mean, maximum, and top-three summaries,"
+    ]
+  },
+  {
+    "scene": 5,
+    "beat": 3,
+    "start": 111.740025,
+    "end": 115.163833,
+    "text": "this gives complementary views of the same history.",
+    "lines": [
+      "this gives complementary views of the same history."
+    ]
+  },
+  {
+    "scene": 6,
+    "beat": 1,
+    "start": 116.4,
+    "end": 120.847407,
+    "text": "We prepare source-specific features from cached vectors and query context.",
+    "lines": [
+      "We prepare source-specific features",
+      "from cached vectors and query context."
+    ]
+  },
+  {
+    "scene": 6,
+    "beat": 1,
+    "start": 120.907407,
+    "end": 123.54,
+    "text": "ExtraTrees learns the final score.",
+    "lines": [
+      "ExtraTrees learns the final score."
+    ]
+  },
+  {
+    "scene": 6,
+    "beat": 2,
+    "start": 123.8,
+    "end": 128.164468,
+    "text": "The public implementation scores five candidates and ranks them within one query.",
+    "lines": [
+      "The public implementation scores five",
+      "candidates and ranks them within one query."
+    ]
+  },
+  {
+    "scene": 6,
+    "beat": 2,
+    "start": 128.224468,
+    "end": 131.74,
+    "text": "Our policy article ranks first despite its zero trace block.",
+    "lines": [
+      "Our policy article ranks first despite its zero trace block."
+    ]
+  },
+  {
+    "scene": 6,
+    "beat": 3,
+    "start": 132.0,
+    "end": 135.296061,
+    "text": "This is an executed synthetic walkthrough.",
+    "lines": [
+      "This is an executed synthetic walkthrough."
+    ]
+  },
+  {
+    "scene": 6,
+    "beat": 3,
+    "start": 135.356061,
+    "end": 139.44,
+    "text": "Does the interface also improve ranking on held-out data?",
+    "lines": [
+      "Does the interface also improve ranking on held-out data?"
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 1,
+    "start": 140.4,
+    "end": 144.732342,
+    "text": "Compared models share the temporal split and candidate pools.",
+    "lines": [
+      "Compared models share the temporal split and candidate pools."
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 1,
+    "start": 144.792342,
+    "end": 148.54,
+    "text": "Training and validation precede the May-June test.",
+    "lines": [
+      "Training and validation precede the May-June test."
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 2,
+    "start": 148.8,
+    "end": 152.622143,
+    "text": "We test recent-window and same-day expansion,",
+    "lines": [
+      "We test recent-window and same-day expansion,"
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 2,
+    "start": 152.682143,
+    "end": 156.14,
+    "text": "each with 1,040 queries from 369 users.",
+    "lines": [
+      "each with 1,040 queries from 369 users."
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 3,
+    "start": 156.4,
+    "end": 158.4875,
+    "text": "Metrics average queries.",
+    "lines": [
+      "Metrics average queries."
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 3,
+    "start": 158.5475,
+    "end": 162.63,
+    "text": "For uncertainty, we resample users while keeping their queries together,",
+    "lines": [
+      "For uncertainty, we resample users",
+      "while keeping their queries together,"
+    ]
+  },
+  {
+    "scene": 7,
+    "beat": 3,
+    "start": 162.69,
+    "end": 166.44,
+    "text": "rather than treating repeated users as independent observations.",
+    "lines": [
+      "rather than treating repeated users as independent observations."
+    ]
+  },
+  {
+    "scene": 8,
+    "beat": 1,
+    "start": 167.45,
+    "end": 171.51398,
+    "text": "The complete record improves NDCG@10 in both regimes,",
+    "lines": [
+      "The complete record improves NDCG@10 in both regimes,"
+    ]
+  },
+  {
+    "scene": 8,
+    "beat": 1,
+    "start": 171.57398,
+    "end": 174.684042,
+    "text": "relative to our operational control.",
+    "lines": [
+      "relative to our operational control."
+    ]
+  },
+  {
+    "scene": 8,
+    "beat": 2,
+    "start": 174.964042,
+    "end": 180.017186,
+    "text": "The absolute gains are 0.0662 in recent-window ranking,",
+    "lines": [
+      "The absolute gains are 0.0662 in recent-window ranking,"
+    ]
+  },
+  {
+    "scene": 8,
+    "beat": 2,
+    "start": 180.077186,
+    "end": 183.400958,
+    "text": "and 0.0218 in same-day ranking.",
+    "lines": [
+      "and 0.0218 in same-day ranking."
+    ]
+  },
+  {
+    "scene": 8,
+    "beat": 3,
+    "start": 183.680958,
+    "end": 186.946774,
+    "text": "Both paired 95% intervals are above zero.",
+    "lines": [
+      "Both paired 95% intervals are above zero."
+    ]
+  },
+  {
+    "scene": 8,
+    "beat": 3,
+    "start": 187.006774,
+    "end": 191.652375,
+    "text": "The advantage appears across two different candidate constructions.",
+    "lines": [
+      "The advantage appears across two different candidate constructions."
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 1,
+    "start": 193.45,
+    "end": 197.903054,
+    "text": "To examine representation separately, we fix 14 context fields",
+    "lines": [
+      "To examine representation separately, we fix 14 context fields"
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 1,
+    "start": 197.963054,
+    "end": 203.22975,
+    "text": "and compare five original semantic coordinates with five learned coordinates.",
+    "lines": [
+      "and compare five original semantic",
+      "coordinates with five learned coordinates."
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 2,
+    "start": 203.50975,
+    "end": 205.664601,
+    "text": "Both paths have 19 inputs.",
+    "lines": [
+      "Both paths have 19 inputs."
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 2,
+    "start": 205.724601,
+    "end": 208.780481,
+    "text": "Direct performs better in recent-window ranking;",
+    "lines": [
+      "Direct performs better in recent-window ranking;"
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 2,
+    "start": 208.840481,
+    "end": 211.650625,
+    "text": "the same-day difference remains uncertain.",
+    "lines": [
+      "the same-day difference remains uncertain."
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 3,
+    "start": 211.930625,
+    "end": 215.904286,
+    "text": "The compact, product-free record also remains competitive.",
+    "lines": [
+      "The compact, product-free record also remains competitive."
+    ]
+  },
+  {
+    "scene": 9,
+    "beat": 3,
+    "start": 215.964286,
+    "end": 221.03175,
+    "text": "That gives us a source-preserving alternative, not just a larger feature vector.",
+    "lines": [
+      "That gives us a source-preserving",
+      "alternative, not just a larger feature vector."
+    ]
+  },
+  {
+    "scene": 10,
+    "beat": 1,
+    "start": 222.45,
+    "end": 225.477049,
+    "text": "The result is not tied to one scorer:",
+    "lines": [
+      "The result is not tied to one scorer:"
+    ]
+  },
+  {
+    "scene": 10,
+    "beat": 1,
+    "start": 225.537049,
+    "end": 231.234083,
+    "text": "structured PEC inputs also improve the tested neural challenger over its control inputs.",
+    "lines": [
+      "structured PEC inputs also improve the tested",
+      "neural challenger over its control inputs."
+    ]
+  },
+  {
+    "scene": 10,
+    "beat": 2,
+    "start": 231.514083,
+    "end": 236.628792,
+    "text": "After jointly removing profile and trace inputs, semantic consumption still helps.",
+    "lines": [
+      "After jointly removing profile and trace",
+      "inputs, semantic consumption still helps."
+    ]
+  },
+  {
+    "scene": 10,
+    "beat": 2,
+    "start": 236.688792,
+    "end": 240.478292,
+    "text": "That tests a different evidence-availability condition.",
+    "lines": [
+      "That tests a different evidence-availability condition."
+    ]
+  },
+  {
+    "scene": 10,
+    "beat": 3,
+    "start": 240.758292,
+    "end": 243.636095,
+    "text": "And across five candidate reselections,",
+    "lines": [
+      "And across five candidate reselections,"
+    ]
+  },
+  {
+    "scene": 10,
+    "beat": 3,
+    "start": 243.696095,
+    "end": 247.903292,
+    "text": "the complete record continues to outperform the operational control.",
+    "lines": [
+      "the complete record continues to outperform the operational control."
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 1,
+    "start": 249.45,
+    "end": 253.907019,
+    "text": "On MIND, we rebuild the interface around what the dataset records:",
+    "lines": [
+      "On MIND, we rebuild the interface around what the dataset records:"
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 1,
+    "start": 253.967019,
+    "end": 258.985208,
+    "text": "history-derived profiles, logged-slate membership, and its available context.",
+    "lines": [
+      "history-derived profiles, logged-slate",
+      "membership, and its available context."
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 2,
+    "start": 259.265208,
+    "end": 263.158688,
+    "text": "With BGE-M3, the full proxy outperforms the control",
+    "lines": [
+      "With BGE-M3, the full proxy outperforms the control"
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 2,
+    "start": 263.218688,
+    "end": 266.397555,
+    "text": "and the 15-field Direct configuration,",
+    "lines": [
+      "and the 15-field Direct configuration,"
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 2,
+    "start": 266.457555,
+    "end": 269.801333,
+    "text": "with nominal paired intervals above zero.",
+    "lines": [
+      "with nominal paired intervals above zero."
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 3,
+    "start": 270.081333,
+    "end": 273.325097,
+    "text": "The transferable idea is explicit source mapping,",
+    "lines": [
+      "The transferable idea is explicit source mapping,"
+    ]
+  },
+  {
+    "scene": 11,
+    "beat": 3,
+    "start": 273.385097,
+    "end": 277.859583,
+    "text": "not the assumption that records from different platforms mean the same thing.",
+    "lines": [
+      "not the assumption that records from",
+      "different platforms mean the same thing."
+    ]
+  },
+  {
+    "scene": 12,
+    "beat": 1,
+    "start": 279.4,
+    "end": 283.737674,
+    "text": "PEC-Fuse connects source-preserving evidence preparation to learned ranking.",
+    "lines": [
+      "PEC-Fuse connects source-preserving",
+      "evidence preparation to learned ranking."
+    ]
+  },
+  {
+    "scene": 12,
+    "beat": 1,
+    "start": 283.797674,
+    "end": 287.024302,
+    "text": "The complete record improves both private regimes;",
+    "lines": [
+      "The complete record improves both private regimes;"
+    ]
+  },
+  {
+    "scene": 12,
+    "beat": 1,
+    "start": 287.084302,
+    "end": 290.14,
+    "text": "the compact direct record remains competitive.",
+    "lines": [
+      "the compact direct record remains competitive."
+    ]
+  },
+  {
+    "scene": 12,
+    "beat": 2,
+    "start": 290.4,
+    "end": 293.689618,
+    "text": "Model each source's meaning and availability first.",
+    "lines": [
+      "Model each source's meaning and availability first."
+    ]
+  },
+  {
+    "scene": 12,
+    "beat": 2,
+    "start": 293.749618,
+    "end": 296.090382,
+    "text": "Learn the combination second.",
+    "lines": [
+      "Learn the combination second."
+    ]
+  },
+  {
+    "scene": 12,
+    "beat": 2,
+    "start": 296.150382,
+    "end": 299.44,
+    "text": "Our code and tutorial make this design inspectable.",
+    "lines": [
+      "Our code and tutorial make this design inspectable."
+    ]
+  }
+]

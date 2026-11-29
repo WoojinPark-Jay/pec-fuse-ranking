@@ -1,0 +1,248 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.474
+How can we rank news when recommendation logs are incomplete?
+
+00:00:03.534 --> 00:00:06.640
+PEC-Fuse keeps each source of evidence distinct until scoring.
+
+00:00:06.900 --> 00:00:09.876
+Developed with Taesu Cheong at Korea University,
+
+00:00:09.936 --> 00:00:14.090
+our approach combines preference,
+recommendation traces, and prior consumption
+
+00:00:14.150 --> 00:00:17.440
+with user and item context in a single candidate record.
+
+00:00:18.400 --> 00:00:21.302
+Consider a policy article for an energy-focused reader.
+
+00:00:21.362 --> 00:00:23.540
+Their stated profile supports it.
+
+00:00:23.800 --> 00:00:26.062
+Earlier clicks also support it,
+
+00:00:26.122 --> 00:00:29.140
+but the retained recommendation trace has no entry.
+
+00:00:29.400 --> 00:00:31.806
+That absence is not dislike.
+
+00:00:31.866 --> 00:00:35.540
+Semantic evidence should remain available to the model.
+
+00:00:36.400 --> 00:00:39.642
+Averaging sources too early hides distinctions.
+
+00:00:39.702 --> 00:00:43.540
+These candidates both receive 0.5, but for opposite reasons.
+
+00:00:43.800 --> 00:00:46.664
+One has profile support; the other, history support.
+
+00:00:46.724 --> 00:00:48.940
+The scalar hides that difference.
+
+00:00:49.200 --> 00:00:52.034
+PEC-Fuse retains separate coordinates
+
+00:00:52.094 --> 00:00:55.540
+so those reasons remain accessible to the learner.
+
+00:00:56.400 --> 00:00:59.519
+For each candidate, P measures profile alignment.
+
+00:00:59.579 --> 00:01:02.906
+E records retained recommendation membership and rank.
+
+00:01:02.966 --> 00:01:05.340
+C summarizes prior consumption.
+
+00:01:05.600 --> 00:01:10.851
+Z adds the context: preference weights,
+history statistics, freshness, and popularity.
+
+00:01:10.911 --> 00:01:15.340
+Similarity is now accompanied by information about the user and item.
+
+00:01:15.600 --> 00:01:20.571
+The complete record contains 25 fields,
+including six explicit products.
+
+00:01:20.631 --> 00:01:25.440
+Each source remains identifiable inside one learned scoring function.
+
+00:01:26.450 --> 00:01:29.606
+Here is how consumption becomes candidate-aware.
+
+00:01:29.666 --> 00:01:33.510
+Keep the click history fixed, and start with our policy article.
+
+00:01:33.790 --> 00:01:36.630
+Policy-related clicks receive most of the weight.
+
+00:01:36.690 --> 00:01:38.888
+Now switch to a sports article:
+
+00:01:38.948 --> 00:01:41.466
+the attention shifts with the candidate.
+
+00:01:41.746 --> 00:01:45.490
+The equation combines semantic similarity with time decay,
+
+00:01:45.550 --> 00:01:48.105
+then sums weighted similarities.
+
+00:01:48.165 --> 00:01:51.680
+Together with mean, maximum, and top-three summaries,
+
+00:01:51.740 --> 00:01:55.164
+this gives complementary views of the same history.
+
+00:01:56.400 --> 00:02:00.847
+We prepare source-specific features
+from cached vectors and query context.
+
+00:02:00.907 --> 00:02:03.540
+ExtraTrees learns the final score.
+
+00:02:03.800 --> 00:02:08.164
+The public implementation scores five
+candidates and ranks them within one query.
+
+00:02:08.224 --> 00:02:11.740
+Our policy article ranks first despite its zero trace block.
+
+00:02:12.000 --> 00:02:15.296
+This is an executed synthetic walkthrough.
+
+00:02:15.356 --> 00:02:19.440
+Does the interface also improve ranking on held-out data?
+
+00:02:20.400 --> 00:02:24.732
+Compared models share the temporal split and candidate pools.
+
+00:02:24.792 --> 00:02:28.540
+Training and validation precede the May-June test.
+
+00:02:28.800 --> 00:02:32.622
+We test recent-window and same-day expansion,
+
+00:02:32.682 --> 00:02:36.140
+each with 1,040 queries from 369 users.
+
+00:02:36.400 --> 00:02:38.488
+Metrics average queries.
+
+00:02:38.548 --> 00:02:42.630
+For uncertainty, we resample users
+while keeping their queries together,
+
+00:02:42.690 --> 00:02:46.440
+rather than treating repeated users as independent observations.
+
+00:02:47.450 --> 00:02:51.514
+The complete record improves NDCG@10 in both regimes,
+
+00:02:51.574 --> 00:02:54.684
+relative to our operational control.
+
+00:02:54.964 --> 00:03:00.017
+The absolute gains are 0.0662 in recent-window ranking,
+
+00:03:00.077 --> 00:03:03.401
+and 0.0218 in same-day ranking.
+
+00:03:03.681 --> 00:03:06.947
+Both paired 95% intervals are above zero.
+
+00:03:07.007 --> 00:03:11.652
+The advantage appears across two different candidate constructions.
+
+00:03:13.450 --> 00:03:17.903
+To examine representation separately, we fix 14 context fields
+
+00:03:17.963 --> 00:03:23.230
+and compare five original semantic
+coordinates with five learned coordinates.
+
+00:03:23.510 --> 00:03:25.665
+Both paths have 19 inputs.
+
+00:03:25.725 --> 00:03:28.780
+Direct performs better in recent-window ranking;
+
+00:03:28.840 --> 00:03:31.651
+the same-day difference remains uncertain.
+
+00:03:31.931 --> 00:03:35.904
+The compact, product-free record also remains competitive.
+
+00:03:35.964 --> 00:03:41.032
+That gives us a source-preserving
+alternative, not just a larger feature vector.
+
+00:03:42.450 --> 00:03:45.477
+The result is not tied to one scorer:
+
+00:03:45.537 --> 00:03:51.234
+structured PEC inputs also improve the tested
+neural challenger over its control inputs.
+
+00:03:51.514 --> 00:03:56.629
+After jointly removing profile and trace
+inputs, semantic consumption still helps.
+
+00:03:56.689 --> 00:04:00.478
+That tests a different evidence-availability condition.
+
+00:04:00.758 --> 00:04:03.636
+And across five candidate reselections,
+
+00:04:03.696 --> 00:04:07.903
+the complete record continues to outperform the operational control.
+
+00:04:09.450 --> 00:04:13.907
+On MIND, we rebuild the interface around what the dataset records:
+
+00:04:13.967 --> 00:04:18.985
+history-derived profiles, logged-slate
+membership, and its available context.
+
+00:04:19.265 --> 00:04:23.159
+With BGE-M3, the full proxy outperforms the control
+
+00:04:23.219 --> 00:04:26.398
+and the 15-field Direct configuration,
+
+00:04:26.458 --> 00:04:29.801
+with nominal paired intervals above zero.
+
+00:04:30.081 --> 00:04:33.325
+The transferable idea is explicit source mapping,
+
+00:04:33.385 --> 00:04:37.860
+not the assumption that records from
+different platforms mean the same thing.
+
+00:04:39.400 --> 00:04:43.738
+PEC-Fuse connects source-preserving
+evidence preparation to learned ranking.
+
+00:04:43.798 --> 00:04:47.024
+The complete record improves both private regimes;
+
+00:04:47.084 --> 00:04:50.140
+the compact direct record remains competitive.
+
+00:04:50.400 --> 00:04:53.690
+Model each source's meaning and availability first.
+
+00:04:53.750 --> 00:04:56.090
+Learn the combination second.
+
+00:04:56.150 --> 00:04:59.440
+Our code and tutorial make this design inspectable.

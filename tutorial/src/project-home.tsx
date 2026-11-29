@@ -1,5 +1,6 @@
 import "./project-home.css";
 import { BrandMark } from "./components/brand-mark";
+import { ResearchVideo } from "./components/research-video";
 
 const REPOSITORY_URL = "https://github.com/WoojinPark-Jay/pec-fuse-ranking";
 const ARTIFACT_URL = "https://anonymous.4open.science/r/pec-fuse-ranking-9F34/README.md";
@@ -60,31 +61,6 @@ export function ProjectHome({ lang }: { lang: "en" | "ko" }) {
           </div>
         </section>
 
-        <section className="project-video-section" id="video" aria-labelledby="video-heading">
-          <div className="project-video-heading">
-            <h2 id="video-heading">Video overview</h2>
-            <p id="video-description">5 minutes · English captions · No audio</p>
-          </div>
-          <video
-            className="project-video"
-            controls
-            playsInline
-            preload="none"
-            poster="./pec-fuse-overview-poster.png"
-            width="1920"
-            height="1080"
-            aria-label="PEC-Fuse research overview"
-            aria-describedby="video-description"
-          >
-            <source src="./pec-fuse-overview-captioned.mp4" type="video/mp4" />
-            <a href="./pec-fuse-overview-captioned.mp4">Download the captioned video</a>
-          </video>
-          <div className="project-video-links">
-            <a href="./pec-fuse-overview-transcript.txt" target="_blank" rel="noopener noreferrer">Read transcript</a>
-            <a href="./pec-fuse-overview-captioned.mp4" download>Download video <span>(24.9 MB)</span></a>
-          </div>
-        </section>
-
         <section className="paper-section abstract-section" id="abstract">
           <div className="section-heading"><p className="section-kicker">{t("논문 개요", "Paper overview")}</p><h2>{t("프로젝트 개요", "Project overview")}</h2></div>
           <div className="abstract-copy">
@@ -93,6 +69,8 @@ export function ProjectHome({ lang }: { lang: "en" | "ko" }) {
             <p>{t("추가 audit에서는 출처 블록을 제거하고, ExtraTrees를 신경망 점수화기로 바꾸고, 다섯 개의 고정 seed로 후보를 재선정했습니다. 버전이 없는 프로필 스냅샷과 날짜 단위 trace는 각 클릭 전에 입력이 존재했는지 확인할 수 없습니다. 확장 MIND audit에서 21-field Full proxy는 BGE-M3와 BGE-base 모두에서 가장 높았습니다. MIND의 P와 C는 history-derived이고 E는 logged-slate membership이므로, 이 공개 결과는 private provenance의 동일 재현이 아닌 적용 경계 audit입니다.", "Additional audits remove source blocks, replace ExtraTrees with a neural scorer, and reselect candidates under five fixed seeds. The unversioned profile snapshot and date-level traces cannot verify whether profile and trace inputs were available before each click. In the expanded-pool MIND audit, the 21-field Full proxy is highest under BGE-M3 and BGE-base; nominal paired user-clustered intervals support both the full-record and explicit-product gains. MIND P and C are history-derived and E marks logged-slate membership, so the public result is a boundary audit rather than a matched replication of private provenance.")}</p>
           </div>
         </section>
+
+        <ResearchVideo />
 
         <section className="paper-section" id="method">
           <div className="section-heading section-heading-centered">
