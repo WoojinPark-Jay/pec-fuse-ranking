@@ -785,7 +785,7 @@ img[alt*="algorithm" i] {
 }
 
 .project-page main > .project-video-section {
-  width: min(calc(100% - 48px), 920px);
+  width: min(calc(100% - 48px), 840px);
   padding-top: 0;
   padding-bottom: 56px;
   scroll-margin-top: 88px;
@@ -834,7 +834,8 @@ img[alt*="algorithm" i] {
 .research-captions p { max-width: 720px; margin: 0; }
 .research-video-controls {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr) 92px 44px;
+  grid-template-columns: 44px minmax(0, 1fr) 92px 76px 44px;
+  grid-template-areas: "play progress time speed expand";
   align-items: center;
   gap: 12px;
   padding: 5px 10px;
@@ -854,9 +855,24 @@ img[alt*="algorithm" i] {
 }
 .research-video-controls button:hover { background: #eaf0ed; }
 .research-video-controls button svg { width: 20px; height: 20px; }
-.research-video-controls input { width: 100%; min-width: 0; height: 36px; margin: 0; accent-color: #315d4d; cursor: pointer; }
+.research-video-play { grid-area: play; }
+.research-video-expand { grid-area: expand; }
+.research-video-controls input { grid-area: progress; width: 100%; min-width: 0; height: 36px; margin: 0; accent-color: #315d4d; cursor: pointer; }
+.research-video-speed {
+  grid-area: speed;
+  width: 76px;
+  height: 44px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 4px;
+  background: #f4f6f5;
+  color: #253e36;
+  font: 500 13px system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
 .research-video-controls :focus-visible { outline: 2px solid var(--ku-crimson); outline-offset: 2px; }
-.research-video-time { font-size: 13px; font-variant-numeric: tabular-nums; text-align: center; white-space: nowrap; }
+.research-video-time { grid-area: time; font-size: 13px; font-variant-numeric: tabular-nums; text-align: center; white-space: nowrap; }
 .research-video-error { margin: 0; padding: 12px; color: #8b262a; }
 .research-player.is-expanded {
   position: fixed;
@@ -941,7 +957,13 @@ img[alt*="algorithm" i] {
   .project-page main > .project-video-section { padding: 0 6px 40px; }
   .project-video-heading h2 { font-size: 24px; }
   .research-captions { block-size: 120px; padding: 12px 16px; font-size: 16px; }
-  .research-video-controls { grid-template-columns: 44px minmax(0, 1fr) 80px 44px; gap: 4px; padding-inline: 4px; }
+  .research-video-controls {
+    grid-template-columns: 44px minmax(0, 1fr) 76px 44px;
+    grid-template-areas: "progress progress progress progress" "play time speed expand";
+    gap: 0 4px;
+    padding-inline: 4px;
+  }
+  .research-video-controls input { height: 28px; }
   .research-video-time { font-size: 12px; }
 
   .project-page .headline-results {

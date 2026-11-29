@@ -3,6 +3,7 @@ import { Maximize, Minimize, Pause, Play, RotateCcw } from "lucide-react";
 import captions from "./video-captions.json";
 
 const LENGTH = 300;
+const PLAYBACK_RATES = [0.75, 1, 1.25, 1.5, 1.75, 2];
 const stamp = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 
 export function ResearchVideo() {
@@ -11,6 +12,7 @@ export function ResearchVideo() {
   const [time, setTime] = useState(0);
   const [duration, setDuration] = useState(LENGTH);
   const [playing, setPlaying] = useState(false);
+  const [playbackRate, setPlaybackRate] = useState(1);
   const [ready, setReady] = useState(false);
   const [expanded, setExpanded] = useState(false);
   const [error, setError] = useState("");
@@ -85,6 +87,7 @@ export function ResearchVideo() {
           onPause={() => setPlaying(false)}
           onEnded={() => { setPlaying(false); setTime(duration); }}
           onTimeUpdate={(event) => setTime(event.currentTarget.currentTime)}
+          onRateChange={(event) => setPlaybackRate(event.currentTarget.playbackRate)}
           onLoadedMetadata={syncMetadata}
           onDurationChange={syncMetadata}
           onCanPlay={syncMetadata}
@@ -96,7 +99,7 @@ export function ResearchVideo() {
           <p>{cue?.text || "\u00a0"}</p>
         </div>
         <div className="research-video-controls" role="group" aria-label="Playback controls">
-          <button type="button" onClick={togglePlay} aria-label={playLabel} title={playLabel}>
+          <button className="research-video-play" type="button" onClick={togglePlay} aria-label={playLabel} title={playLabel}>
             {ended ? <RotateCcw /> : playing ? <Pause /> : <Play />}
           </button>
           <input
@@ -115,7 +118,20 @@ export function ResearchVideo() {
             }}
           />
           <span className="research-video-time" aria-hidden="true">{stamp(time)} / {stamp(duration)}</span>
-          <button type="button" onClick={toggleExpanded} aria-label={expanded ? "Exit full screen" : "Full screen"} title={expanded ? "Exit full screen" : "Full screen"}>
+          <select
+            className="research-video-speed"
+            aria-label="Playback speed"
+            title="Playback speed"
+            value={playbackRate}
+            onChange={(event) => {
+              const rate = Number(event.currentTarget.value);
+              if (video.current) video.current.playbackRate = rate;
+              setPlaybackRate(rate);
+            }}
+          >
+            {PLAYBACK_RATES.map((rate) => <option key={rate} value={rate}>{rate}×</option>)}
+          </select>
+          <button className="research-video-expand" type="button" onClick={toggleExpanded} aria-label={expanded ? "Exit full screen" : "Full screen"} title={expanded ? "Exit full screen" : "Full screen"}>
             {expanded ? <Minimize /> : <Maximize />}
           </button>
         </div>
