@@ -1,6 +1,6 @@
 {
   "revision": "ieee-access-v92-public-artifact-v48",
-  "file_count": 183,
+  "file_count": 186,
   "files": {
     ".gitignore": "c54d8b8293d2c8f73cae3fa032d2eddedad2b902a1cfce2d99a895aadf0df908",
     "CITATION.cff": "7f01e2df57e907a8ab8572529bd75f2f88929ef4aaa1590455f28ec647d93aea",
@@ -116,7 +116,7 @@
     "src/pec_fuse/ranking.py": "5d20786bdf4d90e15381a3caef752e3b3c0d0ba910bcbbbccf911338230d9f7b",
     "src/pec_fuse/schema.py": "0332c44dd43a94f3f55e58d8f8c0d2fbb6cf1b869cc4fac02927ad212da797fc",
     "src/pec_fuse/tie_order.py": "418ead9cd0a80f2e8fc6e8411b0cf05184f34bb21197c62529e91c1f7be21b1a",
-    "tutorial/README.md": "40477b8fe04920010d6ea00a2aad90d0e0801d6dd72415b964ce7c004336ed56",
+    "tutorial/README.md": "df04621d0b227dd7a11afa54db514e21a9e16811cc5dd4b30e00c1eab28dbbe3",
     "tutorial/index.html": "a8a97448e7ecd2fafaf8bd3dbd21b72ec14c4ac64a7013fc34d4a6378686daa8",
     "tutorial/package.json": "f3808c31b3db45369f51ae8e6d178d892321780d1a59f18f98042623233c955c",
     "tutorial/pnpm-lock.yaml": "57ca720fcf3ba74faecc92dee50a8af3d7eff53057335293da0758bd5055e387",
@@ -140,6 +140,11 @@
     "tutorial/public/paper-pool-reselection.png": "1458c32aeb81a9cb0d652fa52b9b34642f101b4200b28f32d1173357d205a096",
     "tutorial/public/paper-protocol.pdf": "1f94f110330cf255a93b2e1cfffe46ee4455880d0f7b2206bd9f9d4a3a09aa14",
     "tutorial/public/paper-protocol.png": "b46ef99fd4fb948d9597926d81eec1380ac8a9e635c9e6b3556c8989ad039308",
+    "tutorial/public/pec-fuse-overview-captioned.mp4": "80d1799ff5b62527753fa43963fc83b0ce9fbbf3719dc5f2595bd773922de270",
+    "tutorial/public/pec-fuse-overview-poster.png": "1f57fa64d2a69920a5c3e375bf4f1e63da8bc4e1791ef18c5269f7493037898f",
+    "tutorial/public/pec-fuse-overview-transcript.txt": "854ad4a1ab153358360873ac6f9cc8763eef8130660f6129cc7d7e6242eba12c",
+    "tutorial/src/components/brand-mark.css": "74f73e5aa16986e7250d482f15c824f2404981b5ce281bb675b86829f0976c8a",
+    "tutorial/src/components/brand-mark.tsx": "5f1f4938724155219e1d4313a392ebf2d83c71365ca3c8132ce0f5bfffe2400a",
     "tutorial/src/components/candidate-budget-story.css": "d563c6ddf580575ecec0485453bca01b6077b0b4c3ce82dc48dac9cc5431db86",
     "tutorial/src/components/candidate-budget-story.tsx": "bb1c852ea2a4f3353265a401beef23fa326d933aa902f1b10086291d3e4856ee",
     "tutorial/src/components/compare.css": "3fa499371000fd0b08c5cf0b5bfba12ebbf4ef2073749fbe06260b06ba2a6408",
@@ -174,16 +179,14 @@
     "tutorial/src/components/model-role-map.css": "e3b42026c759edd8663bb1cc1d0ce2826e537c17244b733843bb3b57062e36c9",
     "tutorial/src/main.tsx": "cf0c0fa2f5d461f9c15404e531bd5df84e70690c926838d42a68e4b0a590fa8e",
     "tutorial/src/mind-worked-example.css": "88b8f29845a33c09d60d5a464d9468c9f47aae8f02bd13377c72d8bf391c0725",
-    "tutorial/src/project-home.css": "46a76904b04b75d2be14997577d82b397ea9aa0bafc1eecc06189c9c7d5d43da",
-    "tutorial/src/project-home.tsx": "76f40866028f305387409162575e18d388c4b084abe97c2d37cf7f2dbddfd952",
+    "tutorial/src/project-home.css": "7714d5dbfc43bbfa5a4ac204ac1a622236959c2edc7a09c71b70c5b808f8549a",
+    "tutorial/src/project-home.tsx": "9d5dcad8a2a64af66feffe62604b7cd7358c727274572ef065bc6cabf7605a1b",
     "tutorial/src/public-tutorial.tsx": "d03929bfe527d3133e45a8c83e4ef649b01717267d7e9931b85716d3649f4225",
     "tutorial/src/public.css": "ea50840a6c38a7a5dab1beae49e8aef7ede63fc6d136964ce562796170ac816f",
     "tutorial/src/research-companion.css": "b43ac87d92366d6cc68bd316dae74ffe16604cf8e6d0d4706aa5226952457ae9",
     "tutorial/src/tutorial-refinement.css": "ca012be7e91c0f3a5bda079eef435b58b7c6f50af18a418c6929f0b74bde600b",
     "tutorial/src/tutorial-routes.ts": "f05e2d531ef79620aa0b46bf02942074786dc52cbc16ec5fdd69b9bce3794bf3",
     "tutorial/tsconfig.json": "83efc1798334967d5a907f26b8cba31fa213f16b5ac0ed5c02fd38e7cf0ceb66",
-    "tutorial/vite.config.ts": "b23daab7b8745fd6fda706c21a1e5577325a5a93f0ef49efb47931f1ad480a9d",
-    "tutorial/src/components/brand-mark.tsx": "5f1f4938724155219e1d4313a392ebf2d83c71365ca3c8132ce0f5bfffe2400a",
-    "tutorial/src/components/brand-mark.css": "74f73e5aa16986e7250d482f15c824f2404981b5ce281bb675b86829f0976c8a"
+    "tutorial/vite.config.ts": "b23daab7b8745fd6fda706c21a1e5577325a5a93f0ef49efb47931f1ad480a9d"
   }
 }

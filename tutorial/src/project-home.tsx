@@ -60,6 +60,31 @@ export function ProjectHome({ lang }: { lang: "en" | "ko" }) {
           </div>
         </section>
 
+        <section className="project-video-section" id="video" aria-labelledby="video-heading">
+          <div className="project-video-heading">
+            <h2 id="video-heading">Video overview</h2>
+            <p id="video-description">5 minutes · English captions · No audio</p>
+          </div>
+          <video
+            className="project-video"
+            controls
+            playsInline
+            preload="none"
+            poster="./pec-fuse-overview-poster.png"
+            width="1920"
+            height="1080"
+            aria-label="PEC-Fuse research overview"
+            aria-describedby="video-description"
+          >
+            <source src="./pec-fuse-overview-captioned.mp4" type="video/mp4" />
+            <a href="./pec-fuse-overview-captioned.mp4">Download the captioned video</a>
+          </video>
+          <div className="project-video-links">
+            <a href="./pec-fuse-overview-transcript.txt" target="_blank" rel="noopener noreferrer">Read transcript</a>
+            <a href="./pec-fuse-overview-captioned.mp4" download>Download video <span>(24.9 MB)</span></a>
+          </div>
+        </section>
+
         <section className="paper-section abstract-section" id="abstract">
           <div className="section-heading"><p className="section-kicker">{t("논문 개요", "Paper overview")}</p><h2>{t("프로젝트 개요", "Project overview")}</h2></div>
           <div className="abstract-copy">

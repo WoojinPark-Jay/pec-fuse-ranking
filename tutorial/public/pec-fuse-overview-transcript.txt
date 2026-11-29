@@ -1,0 +1,51 @@
+PEC-Fuse | Video overview
+Woojin Park and Taesu Cheong, Korea University
+5 minutes | English captions | No audio
+
+00:00 - 00:18 | The question
+
+I'm Woojin Park. With Taesu Cheong at Korea University, we developed PEC-Fuse for news ranking. Our contribution is to preserve preference, recommendation, and consumption evidence until scoring, with context attached, even when recommendation records are incomplete.
+
+00:18 - 00:36 | One article, incomplete records
+
+Consider a policy article for an energy-focused reader. Their stated profile supports it. Earlier clicks also support it, but the retained recommendation trace has no entry. That absence is not dislike. Semantic evidence should remain available to the model.
+
+00:36 - 00:56 | Same score, different reasons
+
+Averaging sources too early hides distinctions. These candidates both receive point five, but for opposite reasons. One has profile support; the other, history support. The scalar hides that difference. PEC-Fuse retains separate coordinates so those reasons remain accessible to the learner.
+
+00:56 - 01:26 | Four questions, one candidate
+
+For each candidate, P measures profile alignment. E records retained recommendation membership and rank. C summarizes prior consumption. Z adds the context: preference weights, history statistics, freshness, and popularity. Similarity is now accompanied by information about the user and item. The complete record contains twenty-five fields, including six explicit products. Each source remains identifiable inside one learned scoring function.
+
+01:26 - 01:56 | Watch the history respond
+
+Here is how consumption becomes candidate-aware. Keep the click history fixed, and start with our policy article. Policy-related clicks receive most of the weight. Now switch to a sports article: the attention shifts with the candidate. The equation combines semantic similarity with time decay, then sums weighted similarities. Together with mean, maximum, and top-three summaries, this gives complementary views of the same history.
+
+01:56 - 02:20 | Evidence becomes a ranked list
+
+We prepare source-specific features from cached vectors and query context. ExtraTrees learns the final score. The public implementation scores five candidates and ranks them within one query. Our policy article ranks first despite its zero trace block. This is an executed synthetic walkthrough. Does the interface also improve ranking on held-out data?
+
+02:20 - 02:47 | A future-day test
+
+Compared models share the temporal split and candidate pools. Training and validation precede the May-June test. We test recent-window and same-day expansion, each with one thousand forty queries from three hundred sixty-nine users. Metrics average queries. For uncertainty, we resample users while keeping their queries together, rather than treating repeated users as independent observations.
+
+02:47 - 03:13 | The main result
+
+The complete record improves NDCG at ten in both regimes, relative to our operational control. The absolute gains are point zero six six two in recent-window ranking, and point zero two one eight in same-day ranking. Both paired ninety-five percent intervals are above zero. The advantage appears across two different candidate constructions.
+
+03:13 - 03:42 | Test the representation itself
+
+To examine representation separately, we fix fourteen context fields and compare five original semantic coordinates with five learned coordinates. Both paths have nineteen inputs. Direct performs better in recent-window ranking; the same-day difference remains uncertain. The compact, product-free record also remains competitive. That gives us a source-preserving alternative, not just a larger feature vector.
+
+03:42 - 04:09 | Three stress tests
+
+The result is not tied to one scorer: structured PEC inputs also improve the tested neural challenger over its control inputs. After jointly removing profile and trace inputs, semantic consumption still helps. That tests a different evidence-availability condition. And across five candidate reselections, the complete record continues to outperform the operational control.
+
+04:09 - 04:39 | A new platform, an explicit mapping
+
+On MIND, we rebuild the interface around what the dataset records: history-derived profiles, logged-slate membership, and its available context. With BGE-M3, the full proxy outperforms the control and the fifteen-field Direct configuration, with nominal paired intervals above zero. The transferable idea is explicit source mapping, not the assumption that records from different platforms mean the same thing.
+
+04:39 - 05:00 | The contribution
+
+PEC-Fuse connects source-preserving evidence preparation to learned ranking. The complete record improves both private regimes; the compact direct record remains competitive. Model each source's meaning and availability first. Learn the combination second. Our code and tutorial make this design inspectable.
